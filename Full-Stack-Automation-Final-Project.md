@@ -1,10 +1,10 @@
 ## This project was created to demonstrate my knowledge and skills in Automation Testing.
 
-**_### About_**
+### **_About_**
 
-_The project demonstrates a smart automation infrastructure. It is built in hierarchy order of modules. The modules contain number of classes with methods. There are main/common/helpers/actions/page_object modules. In this way, the tests can be created in very simple way with a minimum lines of code. Also the infrastructure allows to work with different kinds of applications. Big advantage of the infrastructure is that it can be easy maintained!_
+**_The project demonstrates a smart automation infrastructure. It is built in hierarchy order of modules. The modules contain number of classes with methods. There are main/common/helpers/actions/page_object modules. In this way, the tests can be created in very simple way with a minimum lines of code. Also the infrastructure allows to work with different kinds of applications. Big advantage of the infrastructure is that it can be easy maintained!_**
 
-**_### Project Overview_**
+### **_Project Overview_**
 The project is an example of infrastructure for automation testing on different kinds of platforms:
 
 * Web
@@ -13,7 +13,7 @@ The project is an example of infrastructure for automation testing on different 
 * Electron
 * Desktop
 
-**_### Infrastructure project includes using of:_**
+### **_Infrastructure project includes using of:_**
 
 * Page Object Design Pattern
 * Project Layers(Utilities/Extensions/Work Flows/Test Cases...)
@@ -26,7 +26,7 @@ The project is an example of infrastructure for automation testing on different 
 * DB support
 * CI support
 
-**_### List of applications tested in this project:_**
+### **_List of applications tested in this project:_**
 
 * Swaglabs webpage (Web)
 * ApiDemos (Mobile)
@@ -34,17 +34,17 @@ The project is an example of infrastructure for automation testing on different 
 * ElectronApiDemos (Electron)
 * Windows calculator (Desktop)
 
-**### _Tools & Frameworks used in the project:_**
+### **_Tools & Frameworks used in the project:_**
 
 * TestNG - Testing Framework
 * Listeners - interface used to generate logs and customize the TestNG reports
-* MySQL Free Online DB - used for login to Grafana web page
+* MySQL Free Online DB - used for login to SwagLabs web page
 * Jenkins- for tests execution
 * REST Assured - for API testing
 * Allure Reports - as the main reporting system
 
-**### Tests Execution:**
-> Each of the applications has a few tests for demonstration purpose. These tests can be developed in a very simple way, due to a lot of work with the infrastructure. Sanity Tests
+### **Tests Execution:**
+> Each of the applications has a few tests for demonstration purpose. These tests can be developed in a very simple way, due to a lot of work with the infrastructure. [Sanity Tests](https://github.com/henriquelevites/FullStackTestAutomationFinalProject/tree/main/src/test/java/sanity)
 
 ### _**Known Issues:**_
 Sometimes can be conflicts with some dependencies the applications are using. For example, experitest libraries code and desktop application cannot run together. io.appium dependencies are used for desktop Windows tests, whereas io.appium and com.experitest dependencies cannot run together for mobile tests. (io.appium dependencies should be marked with comments if you want to run Appium mobile tests). Hence, the project is for DEMO purpose only. In production it should be divided into several projects.
